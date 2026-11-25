@@ -1,0 +1,1412 @@
+import type { IconDef } from '../../types';
+
+export const DEVICES_TECH_ICONS: IconDef[] = [
+  {
+    id: 'laptop',
+    name: 'Laptop',
+    category: 'devices-tech',
+    tags: ['laptop', 'computer', 'notebook', 'macbook', 'work', 'screen'],
+    sound: 'lid-pop',
+    preset: 'hinge-open',
+    layers: [
+      {
+        role: 'primary',
+        pivot: [12, 16.5],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          { type: 'rect', x: 5, y: 5, width: 14, height: 10.8, rx: 2 },
+        ],
+      },
+      {
+        role: 'secondary',
+        pivot: [12, 18.2],
+        fillable: true,
+        glass: 'back',
+        shapes: [
+          {
+            type: 'path',
+            d: 'M3.2 17.2h17.6a1.2 1.2 0 0 1 1 1.8l-.4.5a1.5 1.5 0 0 1-1.2.5H3.8a1.5 1.5 0 0 1-1.2-.5l-.4-.5a1.2 1.2 0 0 1 1-1.8Z',
+          },
+        ],
+      },
+      {
+        role: 'detail',
+        pivot: [12, 10.4],
+        fillable: false,
+        cutout: true,
+        shapes: [
+          { type: 'line', x1: 8.5, y1: 9.2, x2: 13.5, y2: 9.2 },
+          { type: 'line', x1: 8.5, y1: 12, x2: 15.5, y2: 12 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'monitor-display',
+    name: 'Monitor Display',
+    category: 'devices-tech',
+    tags: ['monitor', 'display', 'desktop', 'screen', 'computer', 'imac'],
+    sound: 'soft-thud',
+    preset: 'press-click',
+    layers: [
+      {
+        role: 'primary',
+        pivot: [12, 10.5],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          { type: 'rect', x: 3.2, y: 4.2, width: 17.6, height: 12.2, rx: 2.2 },
+        ],
+      },
+      {
+        role: 'secondary',
+        pivot: [12, 18.5],
+        fillable: false,
+        glass: 'back',
+        shapes: [
+          { type: 'line', x1: 12, y1: 16.4, x2: 12, y2: 20 },
+          { type: 'line', x1: 8.2, y1: 20, x2: 15.8, y2: 20 },
+        ],
+      },
+      {
+        role: 'detail',
+        pivot: [12, 10.3],
+        fillable: false,
+        cutout: true,
+        shapes: [
+          { type: 'path', d: 'M7 12.8 10 9.8l2.2 2.2 4.6-4.4' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'smartphone',
+    name: 'Smartphone',
+    category: 'devices-tech',
+    tags: ['smartphone', 'phone', 'mobile', 'iphone', 'device', 'app'],
+    sound: 'bubble-pop',
+    preset: 'wiggle-ring',
+    layers: [
+      {
+        role: 'primary',
+        pivot: [12, 12],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          { type: 'rect', x: 6.4, y: 2.8, width: 11.2, height: 18.4, rx: 2.6 },
+        ],
+      },
+      {
+        role: 'detail',
+        pivot: [12, 12],
+        fillable: false,
+        cutout: true,
+        shapes: [
+          { type: 'line', x1: 10.2, y1: 5.4, x2: 13.8, y2: 5.4 },
+          { type: 'line', x1: 9.8, y1: 18.6, x2: 14.2, y2: 18.6 },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [12, 12],
+        fillable: false,
+        cutout: true,
+        glass: 'accent',
+        shapes: [{ type: 'circle', cx: 12, cy: 12, r: 1.4, fillDot: true }],
+      },
+    ],
+  },
+  {
+    id: 'tablet',
+    name: 'Tablet',
+    category: 'devices-tech',
+    tags: ['tablet', 'ipad', 'touchscreen', 'slate', 'device', 'portable'],
+    sound: 'wood-tap',
+    preset: 'flip-turn',
+    layers: [
+      {
+        role: 'primary',
+        pivot: [12, 12],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          { type: 'rect', x: 4.5, y: 3.2, width: 15, height: 17.6, rx: 2.4 },
+        ],
+      },
+      {
+        role: 'detail',
+        pivot: [12, 18.2],
+        fillable: false,
+        cutout: true,
+        shapes: [
+          { type: 'circle', cx: 12, cy: 18.2, r: 0.9, fillDot: true },
+        ],
+      },
+      {
+        role: 'secondary',
+        pivot: [12, 10.5],
+        fillable: false,
+        cutout: true,
+        glass: 'accent',
+        shapes: [
+          { type: 'rect', x: 7.5, y: 6.5, width: 9, height: 8.2, rx: 1.2 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'smartwatch',
+    name: 'Smartwatch',
+    category: 'devices-tech',
+    tags: ['smartwatch', 'watch', 'wearable', 'fitness', 'time', 'apple-watch'],
+    sound: 'tick-mech',
+    preset: 'tick-tock',
+    layers: [
+      {
+        role: 'secondary',
+        pivot: [12, 12],
+        fillable: true,
+        glass: 'back',
+        shapes: [
+          { type: 'path', d: 'M9 6.5 9.6 3h4.8L15 6.5' },
+          { type: 'path', d: 'M9 17.5 9.6 21h4.8l.6-3.5' },
+          { type: 'line', x1: 18.8, y1: 10.5, x2: 18.8, y2: 13.5 },
+        ],
+      },
+      {
+        role: 'primary',
+        pivot: [12, 12],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          { type: 'rect', x: 6.5, y: 6.5, width: 11, height: 11, rx: 3 },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [12, 12],
+        fillable: false,
+        cutout: true,
+        glass: 'accent',
+        shapes: [
+          { type: 'polyline', points: '12,9.2 12,12.2 14.2,13.4' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'keyboard',
+    name: 'Keyboard',
+    category: 'devices-tech',
+    tags: ['keyboard', 'type', 'keys', 'input', 'typing', 'hardware'],
+    sound: 'tick-mech',
+    preset: 'press-click',
+    layers: [
+      {
+        role: 'primary',
+        pivot: [12, 12],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          { type: 'rect', x: 2.8, y: 6.2, width: 18.4, height: 11.6, rx: 2.4 },
+        ],
+      },
+      {
+        role: 'detail',
+        pivot: [12, 10],
+        fillable: false,
+        cutout: true,
+        shapes: [
+          { type: 'circle', cx: 6.5, cy: 9.6, r: 0.75, fillDot: true },
+          { type: 'circle', cx: 9.2, cy: 9.6, r: 0.75, fillDot: true },
+          { type: 'circle', cx: 12, cy: 9.6, r: 0.75, fillDot: true },
+          { type: 'circle', cx: 14.8, cy: 9.6, r: 0.75, fillDot: true },
+          { type: 'circle', cx: 17.5, cy: 9.6, r: 0.75, fillDot: true },
+          { type: 'circle', cx: 7.4, cy: 12.2, r: 0.75, fillDot: true },
+          { type: 'circle', cx: 10.5, cy: 12.2, r: 0.75, fillDot: true },
+          { type: 'circle', cx: 13.5, cy: 12.2, r: 0.75, fillDot: true },
+          { type: 'circle', cx: 16.6, cy: 12.2, r: 0.75, fillDot: true },
+        ],
+      },
+      {
+        role: 'secondary',
+        pivot: [12, 15],
+        fillable: false,
+        cutout: true,
+        glass: 'accent',
+        shapes: [{ type: 'line', x1: 8.4, y1: 15, x2: 15.6, y2: 15 }],
+      },
+    ],
+  },
+  {
+    id: 'computer-mouse',
+    name: 'Computer Mouse',
+    category: 'devices-tech',
+    tags: ['mouse', 'cursor', 'click', 'scroll', 'pointer', 'hardware'],
+    sound: 'shutter-click',
+    preset: 'press-click',
+    layers: [
+      {
+        role: 'primary',
+        pivot: [12, 12],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          { type: 'rect', x: 6.4, y: 3.2, width: 11.2, height: 17.6, rx: 5.6 },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [12, 8],
+        fillable: false,
+        cutout: true,
+        glass: 'accent',
+        shapes: [{ type: 'line', x1: 12, y1: 6.6, x2: 12, y2: 9.8 }],
+      },
+      {
+        role: 'detail',
+        pivot: [12, 11.2],
+        fillable: false,
+        cutout: true,
+        shapes: [{ type: 'line', x1: 6.8, y1: 11.2, x2: 17.2, y2: 11.2 }],
+      },
+    ],
+  },
+  {
+    id: 'gamepad',
+    name: 'Gamepad',
+    category: 'devices-tech',
+    tags: ['gamepad', 'controller', 'gaming', 'console', 'play', 'video-game'],
+    sound: 'bubble-pop',
+    preset: 'press-click',
+    layers: [
+      {
+        role: 'primary',
+        pivot: [12, 12.5],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          {
+            type: 'path',
+            d: 'M7.2 7.2h9.6a4.4 4.4 0 0 1 4.3 3.6l.6 4.2a2.8 2.8 0 0 1-4.8 2.3l-1.7-1.7H8.8l-1.7 1.7a2.8 2.8 0 0 1-4.8-2.3l.6-4.2a4.4 4.4 0 0 1 4.3-3.6Z',
+          },
+        ],
+      },
+      {
+        role: 'secondary',
+        pivot: [8.2, 11.8],
+        fillable: false,
+        cutout: true,
+        shapes: [
+          { type: 'line', x1: 6.6, y1: 11.8, x2: 9.8, y2: 11.8 },
+          { type: 'line', x1: 8.2, y1: 10.2, x2: 8.2, y2: 13.4 },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [16, 11.8],
+        fillable: false,
+        cutout: true,
+        glass: 'accent',
+        shapes: [
+          { type: 'circle', cx: 15.2, cy: 12.6, r: 0.9, fillDot: true },
+          { type: 'circle', cx: 17.4, cy: 10.8, r: 0.9, fillDot: true },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'joystick',
+    name: 'Joystick',
+    category: 'devices-tech',
+    tags: ['joystick', 'arcade', 'retro', 'game', 'flight', 'control'],
+    sound: 'spring-boing',
+    preset: 'swing-lag',
+    layers: [
+      {
+        role: 'secondary',
+        pivot: [12, 18.2],
+        fillable: true,
+        glass: 'back',
+        shapes: [
+          { type: 'rect', x: 4, y: 15.5, width: 16, height: 5.2, rx: 2 },
+        ],
+      },
+      {
+        role: 'primary',
+        pivot: [12, 15.5],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          { type: 'line', x1: 12, y1: 9.5, x2: 12, y2: 15.5 },
+          { type: 'circle', cx: 12, cy: 6.5, r: 3.2 },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [16.5, 18],
+        fillable: false,
+        cutout: true,
+        glass: 'accent',
+        shapes: [{ type: 'circle', cx: 16.6, cy: 18.1, r: 1, fillDot: true }],
+      },
+    ],
+  },
+  {
+    id: 'headset-vr',
+    name: 'VR Headset',
+    category: 'devices-tech',
+    tags: ['vr', 'virtual-reality', 'headset', 'spatial', 'vision', 'ar'],
+    sound: 'electric-zap',
+    preset: 'peek-pop',
+    layers: [
+      {
+        role: 'secondary',
+        pivot: [12, 7.5],
+        fillable: false,
+        glass: 'back',
+        shapes: [
+          { type: 'path', d: 'M5.5 9.2a6.5 5 0 0 1 13 0' },
+        ],
+      },
+      {
+        role: 'primary',
+        pivot: [12, 13],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          {
+            type: 'path',
+            d: 'M5.5 8.5h13a2.6 2.6 0 0 1 2.6 2.6v3.6a2.6 2.6 0 0 1-2.6 2.6h-3.3a1.8 1.8 0 0 1-1.6-1l-.7-1.2a1 1 0 0 0-1.8 0l-.7 1.2a1.8 1.8 0 0 1-1.6 1H5.5a2.6 2.6 0 0 1-2.6-2.6v-3.6a2.6 2.6 0 0 1 2.6-2.6Z',
+          },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [12, 12.6],
+        fillable: false,
+        cutout: true,
+        glass: 'accent',
+        shapes: [
+          { type: 'circle', cx: 8.2, cy: 12.8, r: 1.5 },
+          { type: 'circle', cx: 15.8, cy: 12.8, r: 1.5 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'printer',
+    name: 'Printer',
+    category: 'devices-tech',
+    tags: ['printer', 'print', 'paper', 'office', 'document', 'hardware'],
+    sound: 'paper-rustle',
+    preset: 'slide-glide',
+    layers: [
+      {
+        role: 'secondary',
+        pivot: [12, 6],
+        fillable: true,
+        glass: 'back',
+        shapes: [
+          { type: 'path', d: 'M7.2 8.5V4.2a1.2 1.2 0 0 1 1.2-1.2h7.2a1.2 1.2 0 0 1 1.2 1.2v4.3' },
+        ],
+      },
+      {
+        role: 'primary',
+        pivot: [12, 12.5],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          { type: 'rect', x: 3.4, y: 8.5, width: 17.2, height: 8, rx: 2.2 },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [12, 17.5],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          { type: 'rect', x: 7.2, y: 14, width: 9.6, height: 6.8, rx: 1.2 },
+        ],
+      },
+      {
+        role: 'detail',
+        pivot: [17, 11.4],
+        fillable: false,
+        cutout: true,
+        shapes: [{ type: 'circle', cx: 17.2, cy: 11.5, r: 0.85, fillDot: true }],
+      },
+    ],
+  },
+  {
+    id: 'scanner',
+    name: 'Scanner',
+    category: 'devices-tech',
+    tags: ['scanner', 'scan', 'barcode', 'ocr', 'laser', 'capture'],
+    sound: 'electric-zap',
+    preset: 'slide-glide',
+    layers: [
+      {
+        role: 'primary',
+        pivot: [12, 12],
+        fillable: true,
+        glass: 'back',
+        shapes: [
+          { type: 'rect', x: 5.8, y: 5.8, width: 12.4, height: 12.4, rx: 2.2 },
+        ],
+      },
+      {
+        role: 'secondary',
+        pivot: [12, 12],
+        fillable: false,
+        glass: 'front',
+        shapes: [
+          { type: 'path', d: 'M3.2 7.5V5.2a2 2 0 0 1 2-2h2.3' },
+          { type: 'path', d: 'M20.8 7.5V5.2a2 2 0 0 0-2-2h-2.3' },
+          { type: 'path', d: 'M3.2 16.5v2.3a2 2 0 0 0 2 2h2.3' },
+          { type: 'path', d: 'M20.8 16.5v2.3a2 2 0 0 1-2 2h-2.3' },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [12, 12],
+        fillable: false,
+        cutout: true,
+        glass: 'accent',
+        shapes: [{ type: 'line', x1: 3.2, y1: 12, x2: 20.8, y2: 12 }],
+      },
+    ],
+  },
+  {
+    id: 'wifi-router',
+    name: 'Wi-Fi Router',
+    category: 'devices-tech',
+    tags: ['router', 'wifi', 'network', 'internet', 'modem', 'wireless'],
+    sound: 'sparkle-chime',
+    preset: 'wave-ripple',
+    layers: [
+      {
+        role: 'secondary',
+        pivot: [12, 13.5],
+        fillable: false,
+        glass: 'back',
+        shapes: [
+          { type: 'line', x1: 7.8, y1: 14.2, x2: 6.2, y2: 8.6 },
+          { type: 'line', x1: 16.2, y1: 14.2, x2: 17.8, y2: 8.6 },
+        ],
+      },
+      {
+        role: 'primary',
+        pivot: [12, 17.2],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          { type: 'rect', x: 3.4, y: 14.2, width: 17.2, height: 6, rx: 2 },
+        ],
+      },
+      {
+        role: 'detail',
+        pivot: [8.5, 17.2],
+        fillable: false,
+        cutout: true,
+        shapes: [
+          { type: 'circle', cx: 7.4, cy: 17.2, r: 0.85, fillDot: true },
+          { type: 'circle', cx: 10.6, cy: 17.2, r: 0.85, fillDot: true },
+          { type: 'line', x1: 14.2, y1: 17.2, x2: 17.2, y2: 17.2 },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [12, 8],
+        fillable: false,
+        glass: 'accent',
+        shapes: [
+          { type: 'path', d: 'M9.2 8.2a4.2 4.2 0 0 1 5.6 0' },
+          { type: 'path', d: 'M7 5.6a7.2 7.2 0 0 1 10 0' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'server-rack',
+    name: 'Server Rack',
+    category: 'devices-tech',
+    tags: ['server', 'rack', 'datacenter', 'database', 'hosting', 'backend'],
+    sound: 'tick-mech',
+    preset: 'heartbeat-wave',
+    layers: [
+      {
+        role: 'primary',
+        pivot: [12, 7.6],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          { type: 'rect', x: 3.4, y: 4.2, width: 17.2, height: 6.6, rx: 2 },
+        ],
+      },
+      {
+        role: 'secondary',
+        pivot: [12, 16.4],
+        fillable: true,
+        glass: 'back',
+        shapes: [
+          { type: 'rect', x: 3.4, y: 13.2, width: 17.2, height: 6.6, rx: 2 },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [12, 12],
+        fillable: false,
+        cutout: true,
+        glass: 'accent',
+        shapes: [
+          { type: 'circle', cx: 7.2, cy: 7.5, r: 0.9, fillDot: true },
+          { type: 'line', x1: 11, y1: 7.5, x2: 17, y2: 7.5 },
+          { type: 'circle', cx: 7.2, cy: 16.5, r: 0.9, fillDot: true },
+          { type: 'line', x1: 11, y1: 16.5, x2: 17, y2: 16.5 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'cpu-chip',
+    name: 'CPU Chip',
+    category: 'devices-tech',
+    tags: ['cpu', 'processor', 'chip', 'silicon', 'compute', 'hardware'],
+    sound: 'electric-zap',
+    preset: 'double-thump',
+    layers: [
+      {
+        role: 'secondary',
+        pivot: [12, 12],
+        fillable: false,
+        glass: 'back',
+        shapes: [
+          { type: 'line', x1: 9, y1: 2.8, x2: 9, y2: 5.5 },
+          { type: 'line', x1: 12, y1: 2.8, x2: 12, y2: 5.5 },
+          { type: 'line', x1: 15, y1: 2.8, x2: 15, y2: 5.5 },
+          { type: 'line', x1: 9, y1: 18.5, x2: 9, y2: 21.2 },
+          { type: 'line', x1: 12, y1: 18.5, x2: 12, y2: 21.2 },
+          { type: 'line', x1: 15, y1: 18.5, x2: 15, y2: 21.2 },
+          { type: 'line', x1: 2.8, y1: 9, x2: 5.5, y2: 9 },
+          { type: 'line', x1: 2.8, y1: 12, x2: 5.5, y2: 12 },
+          { type: 'line', x1: 2.8, y1: 15, x2: 5.5, y2: 15 },
+          { type: 'line', x1: 18.5, y1: 9, x2: 21.2, y2: 9 },
+          { type: 'line', x1: 18.5, y1: 12, x2: 21.2, y2: 12 },
+          { type: 'line', x1: 18.5, y1: 15, x2: 21.2, y2: 15 },
+        ],
+      },
+      {
+        role: 'primary',
+        pivot: [12, 12],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          { type: 'rect', x: 5.5, y: 5.5, width: 13, height: 13, rx: 2.4 },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [12, 12],
+        fillable: true,
+        cutout: true,
+        glass: 'accent',
+        shapes: [
+          { type: 'rect', x: 9.2, y: 9.2, width: 5.6, height: 5.6, rx: 1.2 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'microchip',
+    name: 'Microchip',
+    category: 'devices-tech',
+    tags: ['microchip', 'circuit', 'ic', 'electronics', 'embedded', 'board'],
+    sound: 'electric-zap',
+    preset: 'spark-burst',
+    layers: [
+      {
+        role: 'secondary',
+        pivot: [12, 12],
+        fillable: false,
+        glass: 'back',
+        shapes: [
+          { type: 'line', x1: 3.2, y1: 7.2, x2: 6.5, y2: 7.2 },
+          { type: 'line', x1: 3.2, y1: 10.4, x2: 6.5, y2: 10.4 },
+          { type: 'line', x1: 3.2, y1: 13.6, x2: 6.5, y2: 13.6 },
+          { type: 'line', x1: 3.2, y1: 16.8, x2: 6.5, y2: 16.8 },
+          { type: 'line', x1: 17.5, y1: 7.2, x2: 20.8, y2: 7.2 },
+          { type: 'line', x1: 17.5, y1: 10.4, x2: 20.8, y2: 10.4 },
+          { type: 'line', x1: 17.5, y1: 13.6, x2: 20.8, y2: 13.6 },
+          { type: 'line', x1: 17.5, y1: 16.8, x2: 20.8, y2: 16.8 },
+        ],
+      },
+      {
+        role: 'primary',
+        pivot: [12, 12],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          { type: 'rect', x: 6.5, y: 3.6, width: 11, height: 16.8, rx: 2.2 },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [12, 12],
+        fillable: false,
+        cutout: true,
+        glass: 'accent',
+        shapes: [
+          { type: 'path', d: 'M10.2 3.6a1.8 1.8 0 0 0 3.6 0' },
+          { type: 'polyline', points: '10,15.8 10,12 14,12 14,8.6' },
+          { type: 'circle', cx: 14, cy: 8.4, r: 0.75, fillDot: true },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'battery-full',
+    name: 'Battery Full',
+    category: 'devices-tech',
+    tags: ['battery', 'full', 'power', 'charge', 'energy', 'level'],
+    sound: 'bubble-pop',
+    preset: 'double-thump',
+    layers: [
+      {
+        role: 'primary',
+        pivot: [10.8, 12],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          { type: 'rect', x: 3, y: 6.8, width: 15.6, height: 10.4, rx: 2.4 },
+        ],
+      },
+      {
+        role: 'secondary',
+        pivot: [20, 12],
+        fillable: true,
+        glass: 'back',
+        shapes: [
+          { type: 'rect', x: 19, y: 9.8, width: 2.2, height: 4.4, rx: 0.9 },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [10.8, 12],
+        fillable: false,
+        cutout: true,
+        glass: 'accent',
+        shapes: [
+          { type: 'line', x1: 6.8, y1: 9.8, x2: 6.8, y2: 14.2 },
+          { type: 'line', x1: 10.8, y1: 9.8, x2: 10.8, y2: 14.2 },
+          { type: 'line', x1: 14.8, y1: 9.8, x2: 14.8, y2: 14.2 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'battery-charging',
+    name: 'Battery Charging',
+    category: 'devices-tech',
+    tags: ['battery', 'charging', 'power', 'lightning', 'energy', 'fast-charge'],
+    sound: 'electric-zap',
+    preset: 'spark-burst',
+    layers: [
+      {
+        role: 'primary',
+        pivot: [10.8, 12],
+        fillable: true,
+        glass: 'back',
+        shapes: [
+          { type: 'rect', x: 3, y: 6.8, width: 15.6, height: 10.4, rx: 2.4 },
+        ],
+      },
+      {
+        role: 'secondary',
+        pivot: [20, 12],
+        fillable: true,
+        glass: 'back',
+        shapes: [
+          { type: 'rect', x: 19, y: 9.8, width: 2.2, height: 4.4, rx: 0.9 },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [10.8, 12],
+        fillable: true,
+        cutout: true,
+        glass: 'accent',
+        shapes: [
+          {
+            type: 'path',
+            d: 'M11.6 8.4 8.4 12.4h2.5l-.6 3.2 3.3-4.1h-2.5l.5-3.1Z',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'power-plug',
+    name: 'Power Plug',
+    category: 'devices-tech',
+    tags: ['plug', 'power', 'outlet', 'electric', 'cord', 'socket'],
+    sound: 'metal-clink',
+    preset: 'press-click',
+    layers: [
+      {
+        role: 'secondary',
+        pivot: [12, 6.2],
+        fillable: false,
+        glass: 'back',
+        shapes: [
+          { type: 'line', x1: 9.2, y1: 3.4, x2: 9.2, y2: 8.2 },
+          { type: 'line', x1: 14.8, y1: 3.4, x2: 14.8, y2: 8.2 },
+        ],
+      },
+      {
+        role: 'primary',
+        pivot: [12, 12],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          {
+            type: 'path',
+            d: 'M6.5 8.2h11v3.6a5.5 5.5 0 0 1-11 0V8.2Z',
+          },
+        ],
+      },
+      {
+        role: 'detail',
+        pivot: [12, 19],
+        fillable: false,
+        shapes: [
+          { type: 'path', d: 'M12 17.3v2.2a1.8 1.8 0 0 0 1.8 1.8h1.8' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'usb-cable',
+    name: 'USB Cable',
+    category: 'devices-tech',
+    tags: ['usb', 'cable', 'connector', 'port', 'data', 'charge'],
+    sound: 'metal-clink',
+    preset: 'shackle-pop',
+    layers: [
+      {
+        role: 'secondary',
+        pivot: [12, 5.5],
+        fillable: true,
+        glass: 'back',
+        shapes: [
+          { type: 'rect', x: 8.5, y: 3, width: 7, height: 4.8, rx: 1 },
+        ],
+      },
+      {
+        role: 'primary',
+        pivot: [12, 11.4],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          { type: 'rect', x: 7, y: 7.8, width: 10, height: 7.2, rx: 2.2 },
+        ],
+      },
+      {
+        role: 'detail',
+        pivot: [12, 5.4],
+        fillable: false,
+        cutout: true,
+        shapes: [
+          { type: 'circle', cx: 10.6, cy: 5.4, r: 0.65, fillDot: true },
+          { type: 'circle', cx: 13.4, cy: 5.4, r: 0.65, fillDot: true },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [12, 18],
+        fillable: false,
+        glass: 'accent',
+        shapes: [
+          { type: 'path', d: 'M12 15v3.5c0 1.4 1.1 2.5 2.5 2.5h2' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'lightbulb',
+    name: 'Lightbulb',
+    category: 'devices-tech',
+    tags: ['lightbulb', 'idea', 'lamp', 'bright', 'innovation', 'energy'],
+    sound: 'sparkle-chime',
+    preset: 'spark-burst',
+    layers: [
+      {
+        role: 'primary',
+        pivot: [12, 10],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          {
+            type: 'path',
+            d: 'M9 14.8c-1.8-1.1-3-3.1-3-5.3a6 6 0 1 1 12 0c0 2.2-1.2 4.2-3 5.3-.5.3-.8.9-.8 1.6H9.8c0-.7-.3-1.3-.8-1.6Z',
+          },
+        ],
+      },
+      {
+        role: 'secondary',
+        pivot: [12, 19],
+        fillable: false,
+        glass: 'back',
+        shapes: [
+          { type: 'line', x1: 9.6, y1: 18.8, x2: 14.4, y2: 18.8 },
+          { type: 'line', x1: 10.4, y1: 21, x2: 13.6, y2: 21 },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [12, 10],
+        fillable: false,
+        cutout: true,
+        glass: 'accent',
+        shapes: [
+          { type: 'path', d: 'M10.2 10.2a2 2 0 0 1 3.6 0' },
+          { type: 'line', x1: 12, y1: 11.4, x2: 12, y2: 14 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'desk-lamp-tech',
+    name: 'Desk Lamp',
+    category: 'devices-tech',
+    tags: ['lamp', 'desk', 'study', 'workspace', 'light', 'office'],
+    sound: 'shutter-click',
+    preset: 'hinge-open',
+    layers: [
+      {
+        role: 'secondary',
+        pivot: [15.5, 19.5],
+        fillable: false,
+        glass: 'back',
+        shapes: [
+          { type: 'polyline', points: '13,7 17.8,11.6 14.6,19.8' },
+          { type: 'line', x1: 10, y1: 20.2, x2: 19, y2: 20.2 },
+        ],
+      },
+      {
+        role: 'primary',
+        pivot: [13, 7],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          {
+            type: 'path',
+            d: 'M13.6 4.8 11 3.8 5.2 9.4l6.2 3.8 2.2-8.4Z',
+          },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [7.5, 14],
+        fillable: false,
+        glass: 'accent',
+        shapes: [
+          { type: 'line', x1: 6.4, y1: 13.2, x2: 5.2, y2: 15.2 },
+          { type: 'line', x1: 9.2, y1: 14.6, x2: 8.6, y2: 16.8 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'flashlight',
+    name: 'Flashlight',
+    category: 'devices-tech',
+    tags: ['flashlight', 'torch', 'beam', 'light', 'search', 'camping'],
+    sound: 'shutter-click',
+    preset: 'spark-burst',
+    layers: [
+      {
+        role: 'primary',
+        pivot: [12, 13.5],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          {
+            type: 'path',
+            d: 'M7.5 7.2h9v2.2l-1.8 2.2v7.6a1.8 1.8 0 0 1-1.8 1.8h-1.8a1.8 1.8 0 0 1-1.8-1.8v-7.6L7.5 9.4V7.2Z',
+          },
+        ],
+      },
+      {
+        role: 'detail',
+        pivot: [12, 14.2],
+        fillable: false,
+        cutout: true,
+        shapes: [{ type: 'circle', cx: 12, cy: 14.2, r: 0.9, fillDot: true }],
+      },
+      {
+        role: 'accent',
+        pivot: [12, 5.5],
+        fillable: false,
+        glass: 'accent',
+        shapes: [
+          { type: 'line', x1: 12, y1: 2.8, x2: 12, y2: 4.8 },
+          { type: 'line', x1: 7.4, y1: 3.4, x2: 8.6, y2: 5 },
+          { type: 'line', x1: 16.6, y1: 3.4, x2: 15.4, y2: 5 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'horseshoe-magnet',
+    name: 'Horseshoe Magnet',
+    category: 'devices-tech',
+    tags: ['magnet', 'attract', 'magnetic', 'science', 'physics', 'poles'],
+    sound: 'metal-clink',
+    preset: 'wiggle-ring',
+    layers: [
+      {
+        role: 'primary',
+        pivot: [12, 13.5],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          {
+            type: 'path',
+            d: 'M5.5 6.8h3.6v6.5a2.9 2.9 0 0 0 5.8 0V6.8h3.6v6.5a6.5 6.5 0 0 1-13 0V6.8Z',
+          },
+        ],
+      },
+      {
+        role: 'secondary',
+        pivot: [12, 9.6],
+        fillable: false,
+        cutout: true,
+        glass: 'back',
+        shapes: [
+          { type: 'line', x1: 5.8, y1: 10, x2: 8.8, y2: 10 },
+          { type: 'line', x1: 15.2, y1: 10, x2: 18.2, y2: 10 },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [12, 4],
+        fillable: false,
+        glass: 'accent',
+        shapes: [
+          { type: 'path', d: 'M10.2 4.2 12 2.8l1.8 1.4' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'satellite-dish',
+    name: 'Satellite Dish',
+    category: 'devices-tech',
+    tags: ['satellite', 'dish', 'radar', 'antenna', 'signal', 'space'],
+    sound: 'sparkle-chime',
+    preset: 'wave-ripple',
+    layers: [
+      {
+        role: 'secondary',
+        pivot: [10, 18.5],
+        fillable: false,
+        glass: 'back',
+        shapes: [
+          { type: 'path', d: 'M8.5 16.5 6.2 20.5h7.6l-2.3-4' },
+        ],
+      },
+      {
+        role: 'primary',
+        pivot: [11, 13],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          {
+            type: 'path',
+            d: 'M6 7.8a7.4 7.4 0 0 0 10.4 10.4L6 7.8Z',
+          },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [14.5, 9.5],
+        fillable: false,
+        glass: 'accent',
+        shapes: [
+          { type: 'line', x1: 11.2, y1: 13, x2: 14.5, y2: 9.7 },
+          { type: 'circle', cx: 14.8, cy: 9.4, r: 0.9, fillDot: true },
+          { type: 'path', d: 'M15.4 5.6a4.5 4.5 0 0 1 3.2 3.2' },
+          { type: 'path', d: 'M16.8 3.4a7.5 7.5 0 0 1 4 4' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'quad-drone',
+    name: 'Quad Drone',
+    category: 'devices-tech',
+    tags: ['drone', 'quadcopter', 'uav', 'aerial', 'fly', 'camera'],
+    sound: 'whoosh-launch',
+    preset: 'float-bob',
+    layers: [
+      {
+        role: 'secondary',
+        pivot: [12, 12],
+        fillable: false,
+        glass: 'back',
+        shapes: [
+          { type: 'line', x1: 6.6, y1: 6.6, x2: 17.4, y2: 17.4 },
+          { type: 'line', x1: 17.4, y1: 6.6, x2: 6.6, y2: 17.4 },
+        ],
+      },
+      {
+        role: 'primary',
+        pivot: [12, 12],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          { type: 'rect', x: 9.2, y: 9.2, width: 5.6, height: 5.6, rx: 1.8 },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [12, 12],
+        fillable: false,
+        glass: 'accent',
+        shapes: [
+          { type: 'circle', cx: 5.8, cy: 5.8, r: 2.4 },
+          { type: 'circle', cx: 18.2, cy: 5.8, r: 2.4 },
+          { type: 'circle', cx: 5.8, cy: 18.2, r: 2.4 },
+          { type: 'circle', cx: 18.2, cy: 18.2, r: 2.4 },
+        ],
+      },
+      {
+        role: 'detail',
+        pivot: [12, 12],
+        fillable: false,
+        cutout: true,
+        shapes: [{ type: 'circle', cx: 12, cy: 12, r: 0.9, fillDot: true }],
+      },
+    ],
+  },
+  {
+    id: 'robot',
+    name: 'Robot',
+    category: 'devices-tech',
+    tags: ['robot', 'ai', 'bot', 'android', 'automation', 'assistant'],
+    sound: 'electric-zap',
+    preset: 'blink-wink',
+    layers: [
+      {
+        role: 'accent',
+        pivot: [12, 7.2],
+        fillable: true,
+        glass: 'accent',
+        shapes: [
+          { type: 'line', x1: 12, y1: 4.8, x2: 12, y2: 7.6 },
+          { type: 'circle', cx: 12, cy: 4, r: 1.3 },
+        ],
+      },
+      {
+        role: 'primary',
+        pivot: [12, 13.5],
+        fillable: true,
+        glass: 'back',
+        shapes: [
+          { type: 'rect', x: 4.8, y: 7.6, width: 14.4, height: 11.8, rx: 3.4 },
+          { type: 'line', x1: 3, y1: 12.2, x2: 3, y2: 14.8 },
+          { type: 'line', x1: 21, y1: 12.2, x2: 21, y2: 14.8 },
+        ],
+      },
+      {
+        role: 'secondary',
+        pivot: [12, 13],
+        fillable: false,
+        cutout: true,
+        glass: 'front',
+        shapes: [
+          { type: 'circle', cx: 9.2, cy: 12.4, r: 1.15, fillDot: true },
+          { type: 'circle', cx: 14.8, cy: 12.4, r: 1.15, fillDot: true },
+          { type: 'line', x1: 9.6, y1: 16, x2: 14.4, y2: 16 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'terminal-box',
+    name: 'Terminal Box',
+    category: 'devices-tech',
+    tags: ['terminal', 'console', 'cli', 'shell', 'command', 'bash'],
+    sound: 'tick-mech',
+    preset: 'blink-wink',
+    layers: [
+      {
+        role: 'primary',
+        pivot: [12, 12],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          { type: 'rect', x: 3.2, y: 4.4, width: 17.6, height: 15.2, rx: 2.8 },
+        ],
+      },
+      {
+        role: 'secondary',
+        pivot: [8.6, 12],
+        fillable: false,
+        cutout: true,
+        shapes: [
+          { type: 'polyline', points: '7.2,9.5 10.2,12 7.2,14.5' },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [14.5, 14.5],
+        fillable: false,
+        cutout: true,
+        glass: 'accent',
+        shapes: [{ type: 'line', x1: 12.5, y1: 14.5, x2: 16.5, y2: 14.5 }],
+      },
+    ],
+  },
+  {
+    id: 'code-brackets',
+    name: 'Code Brackets',
+    category: 'devices-tech',
+    tags: ['code', 'brackets', 'developer', 'programming', 'html', 'syntax'],
+    sound: 'tick-mech',
+    preset: 'snip-clamp',
+    layers: [
+      {
+        role: 'primary',
+        pivot: [6.2, 12],
+        fillable: false,
+        glass: 'front',
+        shapes: [{ type: 'polyline', points: '8,7 3.5,12 8,17' }],
+      },
+      {
+        role: 'secondary',
+        pivot: [17.8, 12],
+        fillable: false,
+        glass: 'front',
+        shapes: [{ type: 'polyline', points: '16,7 20.5,12 16,17' }],
+      },
+      {
+        role: 'accent',
+        pivot: [12, 12],
+        fillable: false,
+        glass: 'accent',
+        shapes: [{ type: 'line', x1: 13.8, y1: 5.5, x2: 10.2, y2: 18.5 }],
+      },
+    ],
+  },
+  {
+    id: 'git-branch',
+    name: 'Git Branch',
+    category: 'devices-tech',
+    tags: ['git', 'branch', 'version-control', 'repo', 'fork', 'code'],
+    sound: 'bubble-pop',
+    preset: 'peek-pop',
+    layers: [
+      {
+        role: 'secondary',
+        pivot: [12, 12],
+        fillable: false,
+        glass: 'back',
+        shapes: [
+          { type: 'line', x1: 7.2, y1: 8.4, x2: 7.2, y2: 15.6 },
+          { type: 'path', d: 'M16.8 8.8c0 4.6-4.2 5.4-9.6 6.8' },
+        ],
+      },
+      {
+        role: 'primary',
+        pivot: [7.2, 12],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          { type: 'circle', cx: 7.2, cy: 6.2, r: 2.2 },
+          { type: 'circle', cx: 7.2, cy: 17.8, r: 2.2 },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [16.8, 6.6],
+        fillable: true,
+        glass: 'accent',
+        shapes: [{ type: 'circle', cx: 16.8, cy: 6.6, r: 2.2 }],
+      },
+    ],
+  },
+  {
+    id: 'git-pull-request',
+    name: 'Git Pull Request',
+    category: 'devices-tech',
+    tags: ['git', 'pull-request', 'pr', 'merge', 'review', 'code'],
+    sound: 'bubble-pop',
+    preset: 'slide-glide',
+    layers: [
+      {
+        role: 'secondary',
+        pivot: [12, 12],
+        fillable: false,
+        glass: 'back',
+        shapes: [
+          { type: 'line', x1: 7.2, y1: 8.4, x2: 7.2, y2: 15.6 },
+          { type: 'path', d: 'M16.8 15.6V9.2a3 3 0 0 0-3-3h-2.4' },
+          { type: 'polyline', points: '13.4,4.2 11.4,6.2 13.4,8.2' },
+        ],
+      },
+      {
+        role: 'primary',
+        pivot: [7.2, 12],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          { type: 'circle', cx: 7.2, cy: 6.2, r: 2.2 },
+          { type: 'circle', cx: 7.2, cy: 17.8, r: 2.2 },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [16.8, 17.8],
+        fillable: true,
+        glass: 'accent',
+        shapes: [{ type: 'circle', cx: 16.8, cy: 17.8, r: 2.2 }],
+      },
+    ],
+  },
+  {
+    id: 'code-bug',
+    name: 'Code Bug',
+    category: 'devices-tech',
+    tags: ['bug', 'debug', 'issue', 'error', 'fix', 'testing'],
+    sound: 'tick-mech',
+    preset: 'wiggle-ring',
+    layers: [
+      {
+        role: 'secondary',
+        pivot: [12, 6.5],
+        fillable: true,
+        glass: 'back',
+        shapes: [
+          { type: 'path', d: 'M8.8 8.4a3.2 3.2 0 0 1 6.4 0Z' },
+          { type: 'path', d: 'M10 5.5 8.5 3.6' },
+          { type: 'path', d: 'M14 5.5 15.5 3.6' },
+        ],
+      },
+      {
+        role: 'primary',
+        pivot: [12, 14.2],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          { type: 'rect', x: 6.8, y: 8.4, width: 10.4, height: 11.4, rx: 5.2 },
+        ],
+      },
+      {
+        role: 'detail',
+        pivot: [12, 14.2],
+        fillable: false,
+        cutout: true,
+        shapes: [{ type: 'line', x1: 12, y1: 10.4, x2: 12, y2: 19.4 }],
+      },
+      {
+        role: 'accent',
+        pivot: [12, 14],
+        fillable: false,
+        glass: 'accent',
+        shapes: [
+          { type: 'line', x1: 3.6, y1: 10.5, x2: 6.8, y2: 11.5 },
+          { type: 'line', x1: 20.4, y1: 10.5, x2: 17.2, y2: 11.5 },
+          { type: 'line', x1: 3.2, y1: 14.2, x2: 6.8, y2: 14.2 },
+          { type: 'line', x1: 20.8, y1: 14.2, x2: 17.2, y2: 14.2 },
+          { type: 'line', x1: 4.2, y1: 18, x2: 7.4, y2: 16.8 },
+          { type: 'line', x1: 19.8, y1: 18, x2: 16.6, y2: 16.8 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'cloud-server',
+    name: 'Cloud Server',
+    category: 'devices-tech',
+    tags: ['cloud', 'server', 'saas', 'infrastructure', 'deploy', 'hosting'],
+    sound: 'bubble-pop',
+    preset: 'float-bob',
+    layers: [
+      {
+        role: 'primary',
+        pivot: [12, 8.6],
+        fillable: true,
+        glass: 'front',
+        shapes: [
+          {
+            type: 'path',
+            d: 'M7 13h10.2a3.1 3.1 0 0 0 .45-6.16A4.7 4.7 0 0 0 8.3 6.3a3.2 3.2 0 0 0-1.3 6.7Z',
+          },
+        ],
+      },
+      {
+        role: 'secondary',
+        pivot: [12, 18],
+        fillable: true,
+        glass: 'back',
+        shapes: [
+          { type: 'rect', x: 4.8, y: 15.2, width: 14.4, height: 5.4, rx: 1.8 },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [12, 18],
+        fillable: false,
+        cutout: true,
+        glass: 'accent',
+        shapes: [
+          { type: 'circle', cx: 8.2, cy: 17.9, r: 0.85, fillDot: true },
+          { type: 'line', x1: 11.2, y1: 17.9, x2: 16.2, y2: 17.9 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'fingerprint',
+    name: 'Fingerprint',
+    category: 'devices-tech',
+    tags: ['fingerprint', 'biometric', 'touch-id', 'security', 'auth', 'identity'],
+    sound: 'sparkle-chime',
+    preset: 'heartbeat-wave',
+    layers: [
+      {
+        role: 'primary',
+        pivot: [12, 12],
+        fillable: false,
+        glass: 'back',
+        shapes: [
+          { type: 'path', d: 'M5.2 10.6a7.2 7.2 0 0 1 13.6 0' },
+          { type: 'path', d: 'M5.2 14.8c.4 1.6 1 3.2 2 4.6' },
+          { type: 'path', d: 'M18.8 14.4c-.2 2.2-.9 4-2 5.4' },
+        ],
+      },
+      {
+        role: 'secondary',
+        pivot: [12, 12],
+        fillable: false,
+        glass: 'front',
+        shapes: [
+          { type: 'path', d: 'M7.8 12.2a4.2 4.2 0 0 1 8.4 0c0 2.8-.6 5.2-1.8 7.2' },
+          { type: 'path', d: 'M7.8 15.6c.5 1.8 1.4 3.4 2.8 4.4' },
+        ],
+      },
+      {
+        role: 'accent',
+        pivot: [12, 12.5],
+        fillable: false,
+        glass: 'accent',
+        shapes: [
+          { type: 'path', d: 'M10.4 12.4a1.6 1.6 0 0 1 3.2 0c0 2.6-.7 4.8-2 6.8' },
+        ],
+      },
+    ],
+  },
+];

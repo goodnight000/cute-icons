@@ -1,0 +1,23 @@
+{
+  "name": "springicons",
+  "version": "1.0.0",
+  "description": "500+ animated SVG icons with multi-part spring physics, 4 visual styles (Outline, Solid, Duotone, Glass), and spatial Web Audio.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "validate": "bun run scripts/validate-icons.ts"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.1.0"
+  }
+}
