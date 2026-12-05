@@ -15,7 +15,7 @@ export function generateSvgCode(icon: IconDef, style: IconStyle, size = 24): str
 
 export function generateReactCode(icon: IconDef, style: IconStyle): string {
   const compName = `${pascalCase(icon.id)}Icon`;
-  return `import { SpringIcon, getIcon } from 'springicons';
+  return `import { SpringIcon, getIcon } from 'cute-icons';
 
 const iconDef = getIcon('${icon.id}')!;
 
@@ -33,7 +33,7 @@ export function ${compName}({ size = 24, styleVariant = '${style}' as const }) {
 }
 
 export function generateVanillaCode(icon: IconDef, style: IconStyle): string {
-  return `import { mountSpringIcon, getIcon } from 'springicons';
+  return `import { mountSpringIcon, getIcon } from 'cute-icons';
 
 const el = document.querySelector('#icon-${icon.id}')!;
 const handle = mountSpringIcon(el, getIcon('${icon.id}')!, {

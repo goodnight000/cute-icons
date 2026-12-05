@@ -14,7 +14,7 @@ export interface MountIconOptions {
 }
 
 /**
- * Mounts an animated Springicon into any DOM container (zero framework dependency).
+ * Mounts an animated Cute Icons icon into any DOM container (zero framework dependency).
  */
 export function mountSpringIcon(
   container: HTMLElement,

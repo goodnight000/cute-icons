@@ -1,13 +1,14 @@
 {
-  "name": "springicons",
+  "name": "cute-icons",
   "version": "1.0.0",
-  "description": "500+ animated SVG icons with multi-part spring physics, 4 visual styles (Outline, Solid, Duotone, Glass), and spatial Web Audio.",
+  "description": "554 animated SVG icons with multi-part spring physics, 4 visual styles (Outline, Solid, Duotone, Glass), and spatial Web Audio.",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "validate": "bun run scripts/validate-icons.ts"
+    "validate": "bun run scripts/validate-icons.ts",
+    "readme:previews": "bun run scripts/build-readme-previews.ts"
   },
   "dependencies": {
     "react": "^19.0.0",
