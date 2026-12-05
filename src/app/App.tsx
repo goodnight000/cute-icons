@@ -98,14 +98,14 @@ export function App() {
         <button
           className="brand"
           onClick={() => spatialAudio.unlock()}
-          title="Springicons"
+          title="Cute Icons"
         >
           <span className="brand-badge">
             {brandBell && (
               <SpringIcon icon={brandBell} styleVariant="solid" size={18} trigger="both" sound={soundOn} />
             )}
           </span>
-          <span>Springicons</span>
+          <span>Cute Icons</span>
         </button>
 
         <div className="topbar-actions">

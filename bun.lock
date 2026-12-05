@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "springicons",
+      "name": "cute-icons",
       "dependencies": {
         "react": "^19.0.0",
         "react-dom": "^19.0.0",
